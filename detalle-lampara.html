@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lámpara Colgante Moderna - Lumina</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="estilos-detalle.css">
+</head>
+<body>
+    <!-- Barra superior -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="ImagenesWeb/LogoFulmine.png" alt="Logo Lumina" class="logo-img">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="PaginaPresentación.html">Inicio</a></li>
+                    <li><a href="PaginaPresentación.html">Lámparas</a></li>
+                    <li><a href="PaginaPresentación.html">Abanicos</a></li>
+                    <li><a href="PaginaPresentación.html">Luces</a></li>
+                    <li><a href="PaginaPresentación.html">Accesorios</a></li>
+                    <li><a href="PaginaPresentación.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección de detalle del producto -->
+    <section class="product-detail">
+        <div class="product-container">
+            <div class="product-images">
+                <div class="main-image">
+                    <img id="main-product-image" src="ImagenesWeb/DeFrente1.jpg" alt="Lámpara de techo moderna">
+                </div>
+                <div class="thumbnail-gallery">
+                    <div class="thumbnail active" onclick="changeImage('ImagenesWeb/DeFrente1.jpg')">
+                        <img src="ImagenesWeb/DeFrente1.jpg" alt="Vista frontal">
+                    </div>
+                    <div class="thumbnail" onclick="changeImage('ImagenesWeb/Lateral.jpg')">
+                        <img src="ImagenesWeb/Lateral.jpg" alt="Vista lateral">
+                    </div>
+                    <div class="thumbnail" onclick="changeImage('ImagenesWeb/Lateral iz.jpg')">
+                        <img src="ImagenesWeb/Lateral iz.jpg" alt="Detalle">
+                    </div>
+                    <div class="thumbnail" onclick="changeImage('ImagenesWeb/Techo.jpg')">
+                        <img src="ImagenesWeb/Techo.jpg" alt="En ambiente">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-info">
+                <h1>Lámpara Colgante Moderna</h1>
+                <div class="product-price">$89.99</div>
+                
+                <div class="product-description">
+                    <p>Esta lámpara moderna presenta un diseño contemporáneo 
+                        ligero de color blanco que se integra perfectamente 
+                        en cualquier decoración. Su estructura minimalista la 
+                        convierten en la pieza central ideal para comedores, 
+                        salas de estar o espacios de trabajo.</p>
+                </div>
+                
+                <div class="product-features">
+                    <h3>Características principales:</h3>
+                    <ul>
+                        <li>Material: Plastico</li>
+                        <li>Color: Blanco</li>
+                        <li>Diámetro: 45 cm</li>
+                        <li>Tipo de bombilla: LED (incluida)</li>
+                        <li>Potencia máxima: 60W</li>
+                    </ul>
+                </div>
+                
+                <a href="PaginaPresentación.html" class="back-button">← Volver a la galería</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Sobre Nosotros</h3>
+                    <p>Lumina es una empresa dedicada a ofrecer las mejores soluciones de iluminación para hogares y oficinas.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="PaginaPresentación.html">Inicio</a></li>
+                        <li><a href="PaginaPresentación.html">Lámparas</a></li>
+                        <li><a href="PaginaPresentación.html">Abanicos</a></li>
+                        <li><a href="PaginaPresentación.html">Luces</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <ul>
+                        <li>Dirección: Calle Iluminación 123</li>
+                        <li>Teléfono: (123) 456-7890</li>
+                        <li>Email: info@lumina.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Lumina. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Función para cambiar la imagen principal
+        function changeImage(imageSrc) {
+            // Cambiar la imagen principal
+            document.getElementById('main-product-image').src = imageSrc;
+            
+            // Actualizar miniaturas activas
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            thumbnails.forEach(thumb => {
+                thumb.classList.remove('active');
+            });
+            
+            // Marcar la miniatura clickeada como activa
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+    </body>
+</html>
